@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DVK-MARK PRO – Phần mềm chấm phiếu trắc nghiệm</title>
+<meta name="description" content="DVK-MARK PRO chấm phiếu trắc nghiệm Bộ GD&ĐT và mẫu phiếu tự thiết kế ngay trên máy tính Windows. Dữ liệu bài thi không rời khỏi máy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --giay:#f4f7f9; --trang:#ffffff; --muc:#10243e; --muc-nhat:#4a5b70; --vien:#d5dde5;
+  --xanh:#13a05a; --do:#d9342b; --cam:#f08a00; --nen-xanh:#e4f5ec; --nen-do:#fbe8e6; --nen-cam:#fff1de;
+  --chu-tieu-de:"Bricolage Grotesque","Be Vietnam Pro",system-ui,sans-serif;
+  --chu:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --giay:#0c1828; --trang:#12263f; --muc:#e8eef5; --muc-nhat:#9fb0c4; --vien:#27405e;
+    --xanh:#34c27c; --do:#ff6a5f; --cam:#ffa63a; --nen-xanh:#12382b; --nen-do:#3d1f26; --nen-cam:#3d2d14;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--giay);color:var(--muc);font:400 17px/1.65 var(--chu)}
+a{color:inherit}
+.khung{width:min(1120px,100% - 32px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--cam);outline-offset:3px;border-radius:6px}
+
+/* thanh đầu trang */
+.dau{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--giay) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--vien)}
+.dau .khung{display:flex;align-items:center;gap:20px;height:60px}
+.ten{font:800 20px var(--chu-tieu-de);letter-spacing:-.01em;text-decoration:none;display:flex;align-items:center;gap:10px}
+.ten i{width:18px;height:18px;border-radius:50%;background:var(--muc);box-shadow:0 0 0 3px var(--giay),0 0 0 5px var(--xanh)}
+.dau nav{margin-left:auto;display:flex;gap:22px;font-size:15px}
+.dau nav a{text-decoration:none;color:var(--muc-nhat)}
+.dau nav a:hover{color:var(--muc)}
+@media(max-width:700px){.dau nav a:not(.nut-nho){display:none}}
+.nut-nho{background:var(--muc);color:var(--giay)!important;padding:6px 14px;border-radius:999px;font-weight:600}
+
+/* nút */
+.nut{display:inline-block;font:600 17px var(--chu);padding:13px 24px;border-radius:12px;text-decoration:none;border:2px solid var(--muc);cursor:pointer}
+.nut.chinh{background:var(--muc);color:var(--giay)}
+.nut.chinh:hover{background:var(--xanh);border-color:var(--xanh);color:#fff}
+.nut.phu{background:transparent;color:var(--muc)}
+.nut.phu:hover{background:var(--muc);color:var(--giay)}
+
+/* hero */
+.hero{padding:64px 0 72px}
+.hero .khung{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+@media(max-width:900px){.hero .khung{grid-template-columns:1fr;gap:40px}.hero{padding-top:40px}}
+h1{font:800 clamp(38px,5.6vw,66px)/1.04 var(--chu-tieu-de);letter-spacing:-.025em;margin:0 0 20px}
+.hero p.mo{font-size:19px;color:var(--muc-nhat);max-width:34em;margin:0 0 28px}
+.hang-nut{display:flex;flex-wrap:wrap;gap:12px}
+.ghi-chu-nho{margin-top:14px;font-size:14px;color:var(--muc-nhat)}
+
+/* phiếu thử */
+.phieu{background:var(--trang);border:2px solid var(--muc);border-radius:6px;padding:26px 26px 20px;position:relative;box-shadow:8px 8px 0 var(--muc)}
+.phieu::before,.phieu::after{content:"";position:absolute;width:14px;height:14px;background:var(--muc)}
+.phieu::before{top:-8px;left:-8px}.phieu::after{bottom:-8px;right:-8px}
+.phieu h2{font:600 15px var(--chu);margin:0 0 4px;color:var(--muc-nhat)}
+.phieu .goi-y{font-size:15px;margin:0 0 16px;color:var(--muc)}
+.hang{display:grid;grid-template-columns:62px auto 1fr;gap:6px 14px;align-items:center;padding:12px 0;border-top:1px dashed var(--vien)}
+.hang .so{font:800 18px var(--chu-tieu-de)}
+.cac-o{display:flex;gap:8px}
+.o{width:40px;height:40px;border-radius:50%;border:2px solid var(--muc-nhat);background:transparent;color:var(--muc-nhat);font:600 14px var(--chu);cursor:pointer;position:relative;padding:0;display:grid;place-items:center;transition:background .15s,color .15s}
+.o.to{background:var(--muc);color:var(--giay);border-color:var(--muc)}
+.o::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:4px solid transparent;pointer-events:none;transition:border-color .2s}
+.o.xanh::after{border-color:var(--xanh)}.o.do::after{border-color:var(--do)}.o.cam::after{border-color:var(--cam)}
+.ket-qua{font-size:14.5px;line-height:1.35;font-weight:500}
+.ket-qua.xanh{color:var(--xanh)}.ket-qua.do{color:var(--do)}.ket-qua.cam{color:var(--cam)}
+@media(max-width:480px){.hang{grid-template-columns:44px 1fr}.ket-qua{grid-column:1/-1}.o{width:36px;height:36px}.cac-o{gap:6px}}
+.chu-giai{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px;font-size:14px;color:var(--muc-nhat)}
+.chu-giai span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:7px;vertical-align:-1px;border:3px solid}
+.chu-giai .x::before{border-color:var(--xanh)}.chu-giai .d::before{border-color:var(--do)}.chu-giai .c::before{border-color:var(--cam)}
+@keyframes muc-vao{from{transform:scale(.4);opacity:0}to{transform:scale(1);opacity:1}}
+.vao-san .o.to{animation:muc-vao .35s both;animation-delay:calc(var(--k)*.28s + .4s)}
+@media(prefers-reduced-motion:reduce){.vao-san .o.to{animation:none}.o,.o::after{transition:none}html{scroll-behavior:auto}}
+
+/* mục */
+section.muc{padding:76px 0;border-top:1px solid var(--vien)}
+section.muc.trang{background:var(--trang)}
+h2.tt{font:800 clamp(28px,3.6vw,42px)/1.12 var(--chu-tieu-de);letter-spacing:-.02em;margin:0 0 14px;max-width:18em}
+.dan{color:var(--muc-nhat);max-width:38em;margin:0 0 36px}
+.luoi3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:860px){.luoi3{grid-template-columns:1fr}}
+.the{background:var(--trang);border:1px solid var(--vien);border-radius:14px;padding:24px}
+section.trang .the{background:var(--giay)}
+.the h3{font:800 21px/1.2 var(--chu-tieu-de);margin:0 0 8px}
+.the p{margin:0;color:var(--muc-nhat);font-size:16px}
+.the .phan{font:800 34px var(--chu-tieu-de);color:var(--xanh);line-height:1;margin-bottom:10px}
+
+.hai-cot{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+@media(max-width:860px){.hai-cot{grid-template-columns:1fr;gap:32px}}
+.dong-y{list-style:none;padding:0;margin:0}
+.dong-y li{padding:14px 0 14px 34px;border-top:1px solid var(--vien);position:relative}
+.dong-y li:last-child{border-bottom:1px solid var(--vien)}
+.dong-y li::before{content:"";position:absolute;left:4px;top:21px;width:14px;height:14px;border-radius:50%;background:var(--muc)}
+.dong-y b{display:block;font-weight:600}
+.dong-y span{color:var(--muc-nhat);font-size:16px}
+
+.mau{background:var(--muc);color:var(--giay);border-radius:14px;padding:30px}
+.mau h3{font:800 24px var(--chu-tieu-de);margin:0 0 10px}
+.mau p{margin:0 0 12px;color:color-mix(in srgb,var(--giay) 80%,transparent)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .mau{background:#0a1626;border:1px solid var(--vien);color:var(--muc)}:root:not([data-theme="light"]) .mau p{color:var(--muc-nhat)}}
+
+/* tải về */
+.tai{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
+@media(max-width:860px){.tai{grid-template-columns:1fr}}
+.hop-tai{background:var(--trang);border:2px solid var(--muc);border-radius:14px;padding:28px}
+.hop-tai .ban{font:800 38px var(--chu-tieu-de);letter-spacing:-.02em;line-height:1.1}
+.hop-tai .ghi{white-space:pre-line;color:var(--muc-nhat);font-size:15.5px;margin:12px 0 20px}
+.goi{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:560px){.goi{grid-template-columns:1fr}}
+.goi .the.dam{border:2px solid var(--muc)}
+.goi ul{margin:12px 0 0;padding-left:20px;color:var(--muc-nhat);font-size:16px}
+.goi li{margin:4px 0}
+
+/* nhật ký */
+details.nk{border-top:1px solid var(--vien);padding:16px 0}
+details.nk:last-of-type{border-bottom:1px solid var(--vien)}
+details.nk summary{cursor:pointer;font:800 20px var(--chu-tieu-de);list-style:none;display:flex;justify-content:space-between;gap:12px}
+details.nk summary::-webkit-details-marker{display:none}
+details.nk summary::after{content:"+";font-weight:600;color:var(--muc-nhat)}
+details.nk[open] summary::after{content:"–"}
+details.nk summary small{font:400 15px var(--chu);color:var(--muc-nhat);margin-left:10px}
+details.nk ul{margin:12px 0 4px;padding-left:20px;color:var(--muc-nhat);font-size:16px;max-width:46em}
+details.nk li{margin:6px 0}
+
+/* liên hệ + chân trang */
+.lien-he a.dong{display:inline-block;margin:6px 18px 6px 0;font-weight:600;font-size:18px}
+footer{border-top:1px solid var(--vien);padding:28px 0 40px;color:var(--muc-nhat);font-size:14.5px}
+footer .khung{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+
+<header class="dau">
+  <div class="khung">
+    <a class="ten" href="#"><i></i>DVK-MARK PRO</a>
+    <nav>
+      <a href="#cach-cham">Cách chấm</a>
+      <a href="#mau-phieu">Mẫu phiếu</a>
+      <a href="#rieng-tu">Riêng tư</a>
+      <a href="#tai-ve" class="nut-nho">Tải về</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="khung">
+    <div>
+      <h1>Chấm xong cả xấp phiếu, thấy ngay em nào sai ở đâu.</h1>
+      <p class="mo">DVK-MARK PRO đọc phiếu trắc nghiệm từ ảnh chụp hoặc file quét, chấm điểm và tô màu thẳng lên phiếu để học sinh nhìn là hiểu. Chạy trên máy tính Windows, không cần mạng để chấm.</p>
+      <div class="hang-nut">
+        <a class="nut chinh" href="#tai-ve">Tải bản mới nhất</a>
+        <a class="nut phu" href="#cach-cham">Xem cách chấm</a>
+      </div>
+      <p class="ghi-chu-nho">Chưa kích hoạt vẫn dùng thử được, mỗi lần nhận dạng tối đa 15 bài.</p>
+    </div>
+
+    <div class="phieu vao-san" id="phieu" aria-label="Phiếu thử">
+      <h2>Thử trên phiếu mẫu</h2>
+      <p class="goi-y">Bấm vào các ô để tô hoặc bỏ tô, xem phần mềm báo thế nào.</p>
+      <div id="cac-hang"></div>
+      <div class="chu-giai">
+        <span class="x">Đáp án đúng</span>
+        <span class="d">Ô tô sai</span>
+        <span class="c">Câu lỗi: đáp án đúng báo cam</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="muc trang" id="cach-cham">
+  <div class="khung">
+    <h2 class="tt">Ba phần của đề thi, đọc đủ cả ba</h2>
+    <p class="dan">Phần mềm chấm theo cấu trúc phiếu của Bộ GD&ĐT. Kết quả hiện trên chính tờ phiếu, đối chiếu từng câu với đáp án.</p>
+    <div class="luoi3">
+      <div class="the"><div class="phan">I</div><h3>Chọn một đáp án</h3><p>Câu nào tô sai thì ô đã tô báo đỏ, đáp án đúng báo xanh. Tô hai ô hoặc bỏ trống thì báo cam để thầy cô xem lại.</p></div>
+      <div class="the"><div class="phan">II</div><h3>Đúng – Sai từng ý</h3><p>Chấm riêng từng ý a, b, c, d và tính điểm theo số ý đúng. Mẫu tự thiết kế có thể dùng phiếu 6 ý (a đến f).</p></div>
+      <div class="the"><div class="phan">III</div><h3>Trả lời ngắn</h3><p>Đọc từng ô của số, dấu phẩy và dấu trừ. Khi làm sai, mọi ô thuộc đáp án đúng đều hiện xanh, ví dụ 0,28 sẽ thấy đủ 4 ô.</p></div>
+    </div>
+    <div class="hai-cot" style="margin-top:56px">
+      <div>
+        <h3 style="font:800 26px var(--chu-tieu-de);margin:0 0 12px">Từ xấp phiếu đến bảng điểm</h3>
+        <p class="dan" style="margin:0">Nạp file Excel danh sách thí sinh và đáp án, phần mềm ghép tên theo số báo danh, cảnh báo những bài cần xem lại và xuất bảng điểm ra Excel.</p>
+      </div>
+      <ul class="dong-y">
+        <li><b>Cảnh báo nói rõ lỗi gì</b><span>Ví dụ “Thiếu cột Mã đề: cột 2 (2_1)”. Không phải đoán.</span></li>
+        <li><b>Sửa tay ngay trên ảnh</b><span>Bấm vào ô để tô hoặc bỏ tô. Ghi chú lưu lại câu đã sửa và giờ sửa.</span></li>
+        <li><b>Nhiều mã đề, nhiều môn</b><span>Một đợt thi có nhiều mã đề vẫn chấm trong một lần, môn thi tự ghép theo mã đề.</span></li>
+        <li><b>Mượt khi phóng to</b><span>Kéo, lăn chuột, mở lại bài vừa xem đều tức thì.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="muc" id="mau-phieu">
+  <div class="khung hai-cot">
+    <div>
+      <h2 class="tt">Phiếu của trường không giống mẫu Bộ? Tự vẽ mẫu.</h2>
+      <p class="dan">Chọn ảnh phiếu, kéo từng khối câu hỏi, số báo danh, mã đề lên đúng chỗ, đặt 4 ô đen định vị rồi lưu. Mẫu dùng lại cho lần sau, chép sang máy khác được.</p>
+    </div>
+    <div class="mau">
+      <h3>Mẫu tùy chỉnh</h3>
+      <p>Số câu, số cột, phần I, II (4 hoặc 6 ý), III đặt theo từng khối.</p>
+      <p>Phiếu nghiêng hoặc lệch thì phần mềm nắn lại theo 4 ô định vị. Lệch nhiều có thể kéo 4 góc bằng tay.</p>
+      <p style="margin:0">Có hướng dẫn tạo mẫu từng bước đi kèm bản cài.</p>
+    </div>
+  </div>
+</section>
+
+<section class="muc trang" id="rieng-tu">
+  <div class="khung hai-cot">
+    <div>
+      <h2 class="tt">Bài thi ở lại trên máy của thầy cô</h2>
+      <p class="dan">Phần mềm không tải ảnh phiếu hay điểm số lên mạng. Chấm thi là việc nhạy cảm, nên mọi xử lý diễn ra tại máy.</p>
+    </div>
+    <ul class="dong-y">
+      <li><b>Chấm hoàn toàn không cần mạng</b><span>Mạng chỉ dùng để xác thực bản quyền và dò bản cập nhật.</span></li>
+      <li><b>Bản quyền theo trường</b><span>Mỗi trường dùng được tối đa 5 máy.</span></li>
+      <li><b>Cập nhật có chữ ký số</b><span>Bản cập nhật được kiểm tra chữ ký trước khi cài. Không cài bản giả, không cài lùi phiên bản.</span></li>
+      <li><b>Tự lưu phiên làm việc</b><span>Mất điện hay lỡ tắt máy, mở lại vẫn còn bài đang chấm.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="muc" id="tai-ve">
+  <div class="khung">
+    <h2 class="tt">Tải về và dùng thử</h2>
+    <p class="dan">Cài trên Windows. Khi có bản mới, phần mềm tự báo và cập nhật nếu máy có mạng. Giấy phép và mẫu phiếu của bạn được giữ nguyên.</p>
+    <div class="tai">
+      <div class="hop-tai">
+        <div class="ban" id="so-ban">Bản mới nhất</div>
+        <div class="ghi" id="ghi-chu-ban">Đang lấy thông tin bản mới nhất…</div>
+        <a class="nut chinh" id="nut-tai" href="#lien-he">Liên hệ để nhận bản cài</a>
+      </div>
+      <div class="goi">
+        <div class="the"><h3>Dùng thử</h3><ul><li>Chấm tối đa 15 bài mỗi lần nhận dạng</li><li>Đủ tính năng để thử phiếu của bạn</li></ul></div>
+        <div class="the dam"><h3>Đầy đủ</h3><ul><li>Số bài theo gói đăng ký</li><li>Xuất bảng điểm ra Excel</li><li>Tối đa 5 máy mỗi trường</li></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="muc trang" id="nhat-ky">
+  <div class="khung">
+    <h2 class="tt">Có gì mới</h2>
+    <details class="nk" open><summary>1.8.0 <small>bản mới nhất</small></summary>
+      <ul>
+        <li>Câu lỗi (tô hai đáp án hoặc bỏ trống) báo cam, đáp án đúng tô cam.</li>
+        <li>Tự dò bản mới khi mở phần mềm có mạng.</li>
+        <li>Ghi chú ghi rõ cột SBD, mã đề nào thiếu và những câu đã sửa tay.</li>
+        <li>Phóng to, kéo ảnh và mở lại bài cũ mượt hơn.</li>
+      </ul></details>
+    <details class="nk"><summary>1.7.x</summary>
+      <ul>
+        <li>Phần II có thể có 6 ý (a đến f) trong mẫu tùy chỉnh.</li>
+        <li>Phần III khi sai hiện đủ các ô đáp án đúng màu xanh.</li>
+      </ul></details>
+    <details class="nk"><summary>1.6.x</summary>
+      <ul>
+        <li>Trình tạo và sửa mẫu tùy chỉnh gọn hơn, nút luôn hiện đủ trên màn hình thấp.</li>
+        <li>Nhận bài theo 4 ô định vị của mẫu, bỏ qua dấu bẩn.</li>
+      </ul></details>
+  </div>
+</section>
+
+<section class="muc lien-he" id="lien-he">
+  <div class="khung">
+    <h2 class="tt">Liên hệ</h2>
+    <p class="dan" id="loi-lien-he">Cần bản cài, mã kích hoạt cho trường hay muốn hỏi về mẫu phiếu riêng, hãy nhắn cho tác giả.</p>
+    <div>
+      <a class="dong" id="lh-zalo" hidden></a>
+      <a class="dong" id="lh-email" hidden></a>
+      <a class="dong" id="lh-sdt" hidden></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="khung">
+    <span>DVK-MARK PRO · Tác giả <span id="ten-tac-gia">Đào Văn Khuôn</span></span>
+    <span>Chấm phiếu trắc nghiệm trên Windows</span>
+  </div>
+</footer>
+
+<script>
+/* ====== THAY THÔNG TIN CỦA BẠN Ở ĐÂY (để trống thì mục đó tự ẩn) ====== */
+const CAU_HINH = {
+  zalo:  "",   // ví dụ: "https://zalo.me/0900000000"
+  email: "",   // ví dụ: "ban@example.com"
+  sdt:   "",   // ví dụ: "0900 000 000"
+  taiVeDuPhong: ""   // link Releases nếu muốn nút Tải hiện sẵn khi chưa đọc được update.json
+};
+
+/* ---- liên hệ ---- */
+(function(){
+  const z=document.getElementById("lh-zalo"), e=document.getElementById("lh-email"), s=document.getElementById("lh-sdt");
+  if(CAU_HINH.zalo){z.href=CAU_HINH.zalo;z.textContent="Zalo";z.target="_blank";z.rel="noopener";z.hidden=false}
+  if(CAU_HINH.email){e.href="mailto:"+CAU_HINH.email;e.textContent=CAU_HINH.email;e.hidden=false}
+  if(CAU_HINH.sdt){s.href="tel:"+CAU_HINH.sdt.replace(/\s+/g,"");s.textContent=CAU_HINH.sdt;s.hidden=false}
+  if(!CAU_HINH.zalo&&!CAU_HINH.email&&!CAU_HINH.sdt){
+    document.getElementById("loi-lien-he").textContent="Cần bản cài, mã kích hoạt cho trường hay muốn hỏi về mẫu phiếu riêng, hãy nhắn cho tác giả (điền thông tin liên hệ ở đầu phần script của trang).";
+  }
+})();
+
+/* ---- tải về: đọc update.json cùng thư mục (cũng là file phần mềm dùng để tự cập nhật) ---- */
+(function(){
+  const so=document.getElementById("so-ban"), ghi=document.getElementById("ghi-chu-ban"), nut=document.getElementById("nut-tai");
+  function dungDuPhong(){
+    so.textContent="Bản mới nhất";
+    if(CAU_HINH.taiVeDuPhong){nut.href=CAU_HINH.taiVeDuPhong;nut.textContent="Tải bản cài";ghi.textContent="";}
+    else ghi.textContent="Chưa đọc được thông tin phiên bản. Hãy liên hệ để nhận bản cài.";
+  }
+  fetch("update.json",{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{
+    const p=d.payload||d;
+    if(!p.version||!/^https:\/\//.test(p.url||""))throw 0;
+    so.textContent="Bản "+p.version;
+    ghi.textContent=p.notes||"";
+    nut.href=p.url;nut.textContent="Tải DVK-MARK PRO "+p.version;
+  }).catch(dungDuPhong);
+})();
+
+/* ---- phiếu thử ---- */
+(function(){
+  const CAU=[
+    {so:"Câu 1", dung:"B", chon:["B"]},
+    {so:"Câu 2", dung:"C", chon:["A"]},
+    {so:"Câu 3", dung:"B", chon:["A","D"]}
+  ];
+  const ABCD=["A","B","C","D"];
+  const goc=document.getElementById("cac-hang"), phieu=document.getElementById("phieu");
+  let dem=0;
+  CAU.forEach((c,i)=>{
+    const h=document.createElement("div");h.className="hang";
+    h.innerHTML='<span class="so">'+c.so+'</span><div class="cac-o" role="group" aria-label="'+c.so+'"></div><span class="ket-qua" aria-live="polite"></span>';
+    const cac=h.querySelector(".cac-o");
+    c.nut={};
+    ABCD.forEach(ch=>{
+      const b=document.createElement("button");b.type="button";b.className="o";b.textContent=ch;
+      b.setAttribute("aria-pressed","false");
+      if(c.chon.includes(ch)){b.style.setProperty("--k",dem++);}
+      b.onclick=()=>{
+        phieu.classList.remove("vao-san");
+        const k=c.chon.indexOf(ch);
+        if(k>=0)c.chon.splice(k,1);else c.chon.push(ch);
+        ve(c);
+      };
+      c.nut[ch]=b;cac.appendChild(b);
+    });
+    c.kq=h.querySelector(".ket-qua");
+    goc.appendChild(h);ve(c);
+  });
+  function ve(c){
+    ABCD.forEach(ch=>{
+      const b=c.nut[ch],to=c.chon.includes(ch);
+      b.classList.toggle("to",to);b.setAttribute("aria-pressed",to);
+      b.classList.remove("xanh","do","cam");
+    });
+    const n=c.chon.length;let loai,chu;
+    if(n===1&&c.chon[0]===c.dung){c.nut[c.dung].classList.add("xanh");loai="xanh";chu="Đúng";}
+    else if(n===1){c.nut[c.chon[0]].classList.add("do");c.nut[c.dung].classList.add("xanh");loai="do";chu="Sai, đáp án đúng là "+c.dung;}
+    else{c.nut[c.dung].classList.add("cam");loai="cam";chu=(n===0?"Bỏ trống":"Tô "+n+" ô")+": câu lỗi, đáp án đúng là "+c.dung;}
+    c.kq.className="ket-qua "+loai;c.kq.textContent=chu;
+  }
+})();
+</script>
+</body>
+</html>
