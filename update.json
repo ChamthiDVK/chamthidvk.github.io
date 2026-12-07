@@ -1,10 +1,10 @@
 {
  "payload": {
-  "version": "1.2.1",
-  "url": "https://github.com/ChamthiDVK/chamthidvk.github.io/releases/download/v1.2.1/ChamthiDVK_Setup_v1.2.1.exe",
-  "sha256": "f09c7346ce38447e2a1c8230b88412b23eee0e2069b134ca8371641a2aecdec6",
-  "size": 66288079,
-  "notes": "Đổi biểu trưng mới"
+  "version": "1.2.2",
+  "url": "https://github.com/ChamthiDVK/chamthidvk.github.io/releases/download/v1.2.2/ChamthiDVK_Setup_v1.2.2.exe",
+  "sha256": "7a083b67feaad28ed7c5689baa205d75b765f21fd6fc1139ede03b539de1b4e3",
+  "size": 66301583,
+  "notes": "Bỏ giới hạn xuất, thêm logo tác giả, sửa tự động lưu"
  },
- "sig": "46udeiOkOZpSi4QirSRhK0om9Q73SuSoXuoh7nQobPMmXnocOhWUxf7WvCNQJITVKh2pFOtchWwDtS/yiOcqCA=="
+ "sig": "DhkW3c1S0in710tYEJ9YEJRDCTZ3n4LxbWk1ZLdXT2N3GqHw8hNTbfeb1QCoAMTSzmRxwtU8NHMvWk+1F5iLDA=="
 }
