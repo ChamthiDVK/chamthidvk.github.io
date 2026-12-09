@@ -1,10 +1,10 @@
 {
  "payload": {
-  "version": "1.2.3",
-  "url": "https://github.com/chamthidvk/chamthidvk.github.io/releases/download/v1.2.3/ChamthiDVK_Setup_v1.2.3.exe",
-  "sha256": "c228b6a74fe3b94d8ec0467ebf65effb4c27a19d4e3b2d4a4982ca18c8efea69",
-  "size": 66312645,
-  "notes": "Phieu rieng moi, xoa danh sach, giao dien gon hon"
+  "version": "1.2.4",
+  "url": "https://github.com/ChamthiDVK/chamthidvk.github.io/releases/download/v1.2.4/ChamthiDVK_Setup_v1.2.4.exe",
+  "sha256": "abc327d634ae202775a52c08e0a78869415b7b8fbb959a5b4cfe40e782556013",
+  "size": 51142144,
+  "notes": "Cải tiến chức năng cập nhật tự động và tối ưu phần mềm"
  },
- "sig": "bCMr1JV8DRs2Y1BHoY8z1NSCWFkfg37xmHKDswKuXsgMr8B+nsKYwbcL+cVs1WAkhympE3josUSe6E+xUCICDQ=="
+ "sig": "wvcXbhtqGPUm1cI0vsrq1NAXzsZ3yAE70Xa4LMFzBag/hI1nLvGd80isr578ifs1gN7DrcOp5WyZRjxMjw2/Ag=="
 }
