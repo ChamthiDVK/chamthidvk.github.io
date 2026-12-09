@@ -1,10 +1,10 @@
 {
  "payload": {
   "version": "1.2.4",
-  "url": "https://github.com/ChamthiDVK/chamthidvk.github.io/releases/download/v1.2.4/ChamthiDVK_Setup_v1.2.4.exe",
-  "sha256": "abc327d634ae202775a52c08e0a78869415b7b8fbb959a5b4cfe40e782556013",
-  "size": 51142144,
-  "notes": "Cải tiến chức năng cập nhật tự động và tối ưu phần mềm"
+  "url": "https://github.com/ChamthiDVK/chamthidvk.github.io/releases/download/v1.2.4/DVKTestPro_Setup_v1.2.4.exe",
+  "sha256": "88ecd1ab78a637f29cd4af71f4252424edb575425a0e951d9680586d8261dd0d",
+  "size": 66328436,
+  "notes": "Chuẩn hóa thương hiệu, tối ưu phần mềm và cải tiến cập nhật tự động."
  },
- "sig": "wvcXbhtqGPUm1cI0vsrq1NAXzsZ3yAE70Xa4LMFzBag/hI1nLvGd80isr578ifs1gN7DrcOp5WyZRjxMjw2/Ag=="
+ "sig": "HqGv8QRyJxfzBTPOWIgE2qNkzo/FGPtmA5qp55o0hteeMaS0gsUwpwfpF4HVlXbnVEgV5F/L3Hqfp8RHZ7PDCQ=="
 }
