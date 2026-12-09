@@ -261,7 +261,7 @@ footer .khung{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-bet
     <div class="hop-tai">
       <h3 style="margin-top:0">Dữ liệu mẫu (ZIP)</h3>
       <p>Danh sách số báo danh, đáp án theo mã đề và ảnh scan phiếu trả lời trắc nghiệm mẫu.</p>
-      <a class="nut chinh" href="https://github.com/chamthidvk/chamthidvk.github.io/releases/download/v1.2.3/DVK-TestPro_BoDuLieuMau.zip">Tải bộ dữ liệu thực hành mẫu (.zip)</a>
+      <a class="nut chinh" href="https://github.com/ChamthiDVK/chamthidvk.github.io/releases/download/du-lieu-mau/DVK-TestPro_BoDuLieuMau.zip">Tải bộ dữ liệu thực hành mẫu (.zip)</a>
       <p class="ghi-chu-nho">Sau khi tải về, giải nén file ZIP trước khi nhập dữ liệu vào phần mềm.</p>
     </div>
   </div>
@@ -303,7 +303,7 @@ const CAU_HINH = {
   zalo:  "https://zalo.me/0989226247",   // ví dụ: "https://zalo.me/0900000000"
   email: "",   // ví dụ: "ban@example.com"
   sdt:   "0989226247",   // ví dụ: "0900 000 000"
-  taiVeDuPhong: ""   // link Releases nếu muốn nút Tải hiện sẵn khi chưa đọc được update.json
+  taiVeDuPhong: "https://github.com/ChamthiDVK/chamthidvk.github.io/releases/latest"   // link Releases nếu muốn nút Tải hiện sẵn khi chưa đọc được update.json
 };
 
 /* ---- liên hệ ---- */
@@ -328,11 +328,11 @@ const CAU_HINH = {
   fetch("update.json",{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{
     const p=d.payload||d;
     if(!p.version||!/^https:\/\//.test(p.url||""))throw 0;
-    so.textContent="Bản "+p.version;
+    so.textContent="Bản V"+String(p.version).replace(/^v\.?/i, "");
     const nv=document.getElementById("nk-version"); if(nv) nv.textContent="V"+String(p.version).replace(/^v\.?/i, "");
     const nn=document.getElementById("nk-notes"); if(p.notes&&nn) nn.textContent=p.notes;
     ghi.textContent=p.notes||"";
-    nut.href=p.url;nut.textContent="Tải Chấm thi DVK-TestPro "+p.version;
+    nut.href=p.url;nut.textContent="Tải Chấm thi DVK-TestPro V"+String(p.version).replace(/^v\.?/i, "");
   }).catch(dungDuPhong);
 })();
 
