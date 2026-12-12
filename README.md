@@ -1,4 +1,4 @@
-# Chấm thi DVK-TestPro
+# Chấm thi DVK-TestPC
 
 **Phần mềm chấm thi trắc nghiệm: Nhanh - Gọn - Chính xác.**
 
