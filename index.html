@@ -263,7 +263,7 @@ footer .khung{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-bet
       <div class="hop-tai">
         <div class="ban" id="so-ban">Bản mới nhất</div>
         <div class="ghi" id="ghi-chu-ban">Đang lấy thông tin bản mới nhất…</div>
-        <a class="nut chinh" id="nut-tai" href="#lien-he">Liên hệ để nhận bản cài</a>
+        <a class="nut chinh" id="nut-tai" href="https://github.com/ChamthiDVK/chamthidvk.github.io/releases/download/v1.0.2/DVK-TestPC_Setup_v1.0.2.exe">Tải DVK-TestPC V1.0.2</a>
       </div>
       <div class="goi">
         <div class="the"><h3>Dùng thử</h3><ul><li>Chấm tối đa 100 bài mỗi tháng</li>
@@ -324,7 +324,7 @@ const CAU_HINH = {
   zalo:  "https://zalo.me/0989226247",   // ví dụ: "https://zalo.me/0900000000"
   email: "",   // ví dụ: "ban@example.com"
   sdt:   "0989226247",   // ví dụ: "0900 000 000"
-  taiVeDuPhong: ""
+  taiVeDuPhong: "https://github.com/ChamthiDVK/chamthidvk.github.io/releases/download/v1.0.2/DVK-TestPC_Setup_v1.0.2.exe"
 };
 
 /* ---- liên hệ ---- */
@@ -343,11 +343,12 @@ const CAU_HINH = {
   const so=document.getElementById("so-ban"), ghi=document.getElementById("ghi-chu-ban"), nut=document.getElementById("nut-tai");
   function dungDuPhong(){
     so.textContent="Bản mới nhất";
-    if(CAU_HINH.taiVeDuPhong){nut.href=CAU_HINH.taiVeDuPhong;nut.textContent="Tải bản cài";ghi.textContent="";}
+    if(CAU_HINH.taiVeDuPhong){nut.href=CAU_HINH.taiVeDuPhong;nut.textContent="Tải DVK-TestPC V1.0.2";so.textContent="Bản V1.0.2";ghi.textContent="";}
     else ghi.textContent="Chưa đọc được thông tin phiên bản. Hãy liên hệ để nhận bản cài.";
   }
   fetch("update.json",{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{
     const p=d.payload||d;
+    if(CAU_HINH.taiVeDuPhong && p.url!==CAU_HINH.taiVeDuPhong) return dungDuPhong();
     if(!p.version||!/^https:\/\//.test(p.url||""))throw 0;
     so.textContent="Bản V"+String(p.version).replace(/^v\.?/i, "");
     const nv=document.getElementById("nk-version"); if(nv) nv.textContent="V"+String(p.version).replace(/^v\.?/i, "");
