@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DVK-TestPC – Phần mềm chấm phiếu trắc nghiệm</title>
-<meta name="description" content="DVK-TestPC chấm phiếu trắc nghiệm Bộ GD&ĐT và mẫu phiếu tự thiết kế ngay trên máy tính Windows. Dữ liệu bài thi không rời khỏi máy.">
+<title>Trải nghiệm chấm thi trắc nghiệm cho toàn trường bằng phần mềm Chấm Thi DVK - TestPro</title>
+<meta name="description" content="Chấm Thi DVK - TestPro chấm phiếu trắc nghiệm Bộ GD&ĐT và mẫu phiếu tự thiết kế ngay trên máy tính Windows. Dữ liệu bài thi không rời khỏi máy.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap" rel="stylesheet">
@@ -142,10 +142,10 @@ footer .khung{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-bet
 
 <header class="dau">
   <div class="khung">
-    <a class="ten" href="#"><img class="logo" src="dvk-testpc-logo.webp" alt="">DVK-TestPC</a>
+    <a class="ten" href="#"><img class="logo" src="dvk-testpro-logo.webp" alt="">Chấm Thi DVK - TestPro</a>
     <nav>
       <a href="#cach-cham">Cách chấm</a>
-
+      <a href="#dien-thoai">Chấm bằng điện thoại</a>
       <a href="#mau-phieu">Mẫu phiếu</a>
       <a href="#du-lieu-mau">Dữ liệu mẫu</a>
       <a href="#rieng-tu">Riêng tư</a>
@@ -158,15 +158,17 @@ footer .khung{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-bet
 <section class="hero">
   <div class="khung">
     <div>
-      <h1>Chấm xong cả xấp phiếu, thấy ngay em nào sai ở đâu.</h1>
-      <p class="mo">DVK-TestPC đọc phiếu trắc nghiệm từ ảnh chụp hoặc file quét, chấm điểm và tô màu thẳng lên phiếu để học sinh nhìn là hiểu. Chạy trên máy tính Windows, dữ liệu bài thi nằm lại trên máy của bạn.</p>
+      <h1>Trải nghiệm chấm thi trắc nghiệm cho toàn trường bằng phần mềm</h1>
+      <p class="ghi-chu-nho"><strong>Dễ thao tác – Vòng màu chỉ ô đã đọc – Kiểm tra nhanh phiếu có cảnh báo.</strong></p>
+      <p class="mo">Chấm Thi DVK - TestPro đọc phiếu trắc nghiệm từ ảnh chụp hoặc file quét, chấm điểm và tô màu thẳng lên phiếu để học sinh nhìn là hiểu. Chạy trên máy tính Windows, dữ liệu bài thi nằm lại trên máy của bạn.</p>
       <div class="hang-nut">
         <a class="nut chinh" href="#tai-ve">Tải bản mới nhất</a>
         <a class="nut phu" href="#cach-cham">Xem cách chấm</a>
-
+        <a class="nut phu" href="#dien-thoai">Chấm bằng điện thoại</a>
         <a class="nut phu" href="#du-lieu-mau">Tải dữ liệu mẫu</a>
       </div>
-      <p class="ghi-chu-nho">Lần đầu cài đặt chỉ cần đăng ký dùng thử miễn phí (cần Internet), không phải chờ duyệt.</p>
+      <p class="ghi-chu-nho"><strong>Cá nhân</strong><br>Dành cho giáo viên muốn tự chấm và kiểm tra bài trắc nghiệm của các lớp mình phụ trách. Đăng ký trên <strong>1 máy</strong>, miễn phí <strong>5.000 bài trong một năm bản quyền</strong>. Hệ thống tự cấp mã sau khi kiểm tra thông tin đăng ký.</p>
+      <p class="ghi-chu-nho"><strong>Nhà trường</strong><br>Dành cho trường muốn tổ chức chấm thi tập trung cho nhiều lớp, nhiều khối hoặc nhiều môn, có nhiều giáo viên cùng tham gia. Trường cử người phụ trách đăng ký. Tối đa <strong>5 máy</strong> dùng chung <strong>50.000 bài một năm bản quyền</strong>. Cần Internet khi nhận dạng để kiểm tra hạn mức chung.</p>
     </div>
 
     <div class="phieu vao-san" id="phieu" aria-label="Phiếu thử">
@@ -206,6 +208,25 @@ footer .khung{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-bet
   </div>
 </section>
 
+<section class="muc" id="dien-thoai">
+  <div class="khung hai-cot">
+    <div>
+      <h2 class="tt">Chấm bằng điện thoại, không cần cài app</h2>
+      <p class="dan">Mở trang web, đưa 4 ô vuông đen ở 4 góc phiếu vào khung camera. Đủ 4 ô và giữ yên máy khoảng 1 giây là tự chụp và chấm, hiện ngay điểm, vòng xanh đỏ trên phiếu.</p>
+      <div class="hang-nut">
+        <a class="nut chinh" href="https://chamthidvk.github.io/DVK_Test_Mobile/" target="_blank" rel="noopener">Mở bản chấm trên điện thoại</a>
+      </div>
+      <p class="ghi-chu-nho">Bản thử, dùng miễn phí. Chạy trên Chrome (Android) và Safari (iPhone). Ảnh chụp xử lý ngay trong điện thoại, không gửi đi đâu.</p>
+    </div>
+    <div class="mau">
+      <h3>Có sẵn đủ quy trình</h3>
+      <p>Nạp file Excel đáp án và danh sách thí sinh (cùng file với bản Windows).</p>
+      <p>Chụp xong xem lại bài, sửa SBD, mã đề hoặc từng đáp án nếu máy đọc sai, điểm tự tính lại.</p>
+      <p style="margin:0">Xuất bảng điểm Excel, ảnh bài đã chấm và bản sao lưu kỳ thi.</p>
+    </div>
+  </div>
+</section>
+
 <section class="muc" id="mau-phieu">
   <div class="khung hai-cot">
     <div>
@@ -228,7 +249,7 @@ footer .khung{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-bet
       <p class="dan">Phần mềm không tải ảnh phiếu hay điểm số lên mạng. Chấm thi là việc nhạy cảm, nên mọi xử lý diễn ra tại máy.</p>
     </div>
     <ul class="dong-y">
-      <li><b>Chấm ngay trên máy, không cần mạng lúc đang chấm</b><span>Mạng chỉ dùng để xác thực bản quyền định kỳ (bản dùng thử cần kết nối ít nhất 3 ngày một lần) và dò bản cập nhật.</span></li>
+      <li><b>Xử lý phiếu ngay trên máy</b><span>Khi nhận dạng bằng gói Nhà trường, cần Internet để kiểm tra hạn mức chung. Phần mềm gửi số phiếu của lượt nhận dạng để tính hạn mức chung. Mở hồ sơ đã chấm hoặc xuất kết quả không tính thêm. Ảnh phiếu và điểm số được lưu trên máy.</span></li>
       <li><b>Bản quyền theo trường</b><span>Mỗi trường dùng được tối đa 5 máy.</span></li>
       <li><b>Cập nhật có chữ ký số</b><span>Bản cập nhật được kiểm tra chữ ký trước khi cài. Không cài bản giả, không cài lùi phiên bản.</span></li>
       <li><b>Tự lưu phiên làm việc</b><span>Mất điện hay lỡ tắt máy, mở lại vẫn còn bài đang chấm.</span></li>
@@ -244,12 +265,12 @@ footer .khung{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-bet
       <div class="hop-tai">
         <div class="ban" id="so-ban">Bản mới nhất</div>
         <div class="ghi" id="ghi-chu-ban">Đang lấy thông tin bản mới nhất…</div>
-        <a class="nut chinh" id="nut-tai" href="https://github.com/ChamthiDVK/chamthidvk.github.io/releases/download/v1.0.2/DVK-TestPC_Setup_v1.0.2.exe">Tải DVK-TestPC V1.0.2</a>
+        <a class="nut chinh" id="nut-tai" href="#lien-he">Liên hệ để nhận bản cài</a>
       </div>
       <div class="goi">
         <div class="the"><h3>Dùng thử</h3><ul><li>Chấm tối đa 100 bài mỗi tháng</li>
 <li>Nạp bài thoải mái, xuất Excel, PDF, ảnh tùy ý</li>
-<li>Đăng ký miễn phí lần đầu, cần Internet</li></ul></div>
+<li>Đăng ký chương trình miễn phí. Hồ sơ Nhà trường cần được duyệt.</li></ul></div>
         <div class="the dam"><h3>Đầy đủ</h3><ul><li>Số bài theo gói đăng ký</li><li>Xuất bảng điểm ra Excel</li><li>Tối đa 5 máy mỗi trường</li></ul></div>
       </div>
     </div>
@@ -259,12 +280,12 @@ footer .khung{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-bet
 <section class="muc trang" id="du-lieu-mau">
   <div class="khung">
     <h2 class="tt">Bộ dữ liệu thực hành mẫu</h2>
-    <p class="dan">Tải tệp Excel mẫu để thực hành nhập danh sách thí sinh và đáp án trên DVK-TestPC cho Windows.</p>
+    <p class="dan">Tải bộ dữ liệu mẫu, giải nén và sử dụng để thực hành quy trình chấm thi trên Chấm Thi DVK - TestPro.</p>
     <div class="hop-tai">
-      <h3 style="margin-top:0">Tệp Excel mẫu</h3>
-      <p>Danh sách số báo danh và đáp án theo mã đề để thực hành.</p>
-      <a class="nut chinh" href="./DVK-TestPC_Mau_SBD_Dap_An.xlsx">Tải SBD và đáp án mẫu (.xlsx)</a>
-      <p class="ghi-chu-nho">Vào SBD - Đáp án, chọn cùng tệp cho hai nút Nhập SBD và Nhập đáp án.</p>
+      <h3 style="margin-top:0">Dữ liệu mẫu (ZIP)</h3>
+      <p>Danh sách số báo danh, đáp án theo mã đề và ảnh scan phiếu trả lời trắc nghiệm mẫu.</p>
+      <a class="nut chinh" href="https://github.com/ChamthiDVK/chamthidvk.github.io/releases/download/du-lieu-mau/DVK-TestPro_BoDuLieuMau.zip">Tải bộ dữ liệu thực hành mẫu (.zip)</a>
+      <p class="ghi-chu-nho">Sau khi tải về, giải nén file ZIP trước khi nhập dữ liệu vào phần mềm.</p>
     </div>
   </div>
 </section>
@@ -294,7 +315,7 @@ footer .khung{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-bet
 
 <footer>
   <div class="khung">
-    <span>DVK-TestPC · Tác giả <span id="ten-tac-gia">Đào Văn Khuôn</span></span>
+    <span>Chấm Thi DVK - TestPro · Tác giả <span id="ten-tac-gia">Đào Văn Khuôn</span></span>
     <span>Chấm phiếu trắc nghiệm trên Windows</span>
   </div>
 </footer>
@@ -305,7 +326,7 @@ const CAU_HINH = {
   zalo:  "https://zalo.me/0989226247",   // ví dụ: "https://zalo.me/0900000000"
   email: "",   // ví dụ: "ban@example.com"
   sdt:   "0989226247",   // ví dụ: "0900 000 000"
-  taiVeDuPhong: "https://github.com/ChamthiDVK/chamthidvk.github.io/releases/download/v1.0.2/DVK-TestPC_Setup_v1.0.2.exe"
+  taiVeDuPhong: "https://github.com/ChamthiDVK/chamthidvk.github.io/releases/latest"   // link Releases nếu muốn nút Tải hiện sẵn khi chưa đọc được update.json
 };
 
 /* ---- liên hệ ---- */
@@ -324,18 +345,17 @@ const CAU_HINH = {
   const so=document.getElementById("so-ban"), ghi=document.getElementById("ghi-chu-ban"), nut=document.getElementById("nut-tai");
   function dungDuPhong(){
     so.textContent="Bản mới nhất";
-    if(CAU_HINH.taiVeDuPhong){nut.href=CAU_HINH.taiVeDuPhong;nut.textContent="Tải DVK-TestPC V1.0.2";so.textContent="Bản V1.0.2";ghi.textContent="";}
+    if(CAU_HINH.taiVeDuPhong){nut.href=CAU_HINH.taiVeDuPhong;nut.textContent="Tải bản cài";ghi.textContent="";}
     else ghi.textContent="Chưa đọc được thông tin phiên bản. Hãy liên hệ để nhận bản cài.";
   }
   fetch("update.json",{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{
     const p=d.payload||d;
-    if(CAU_HINH.taiVeDuPhong && p.url!==CAU_HINH.taiVeDuPhong) return dungDuPhong();
     if(!p.version||!/^https:\/\//.test(p.url||""))throw 0;
     so.textContent="Bản V"+String(p.version).replace(/^v\.?/i, "");
     const nv=document.getElementById("nk-version"); if(nv) nv.textContent="V"+String(p.version).replace(/^v\.?/i, "");
     const nn=document.getElementById("nk-notes"); if(p.notes&&nn) nn.textContent=p.notes;
     ghi.textContent=p.notes||"";
-    nut.href=p.url;nut.textContent="Tải DVK-TestPC V"+String(p.version).replace(/^v\.?/i, "");
+    nut.href=p.url;nut.textContent="Tải Chấm Thi DVK - TestPro V"+String(p.version).replace(/^v\.?/i, "");
   }).catch(dungDuPhong);
 })();
 

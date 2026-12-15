@@ -1,0 +1,10 @@
+{
+ "payload": {
+  "version": "1.2.3",
+  "url": "https://github.com/ChamthiDVK/chamthidvk.github.io/releases/download/v1.2.3/DVK-TestPro_Setup_v1.2.3.exe",
+  "sha256": "e2cd9db6153d7ad68f6907e05963e700a6319ae0bed2cd0f2ee99fff9df4f5a4",
+  "size": 65960920,
+  "notes": "Cập nhật thỏa thuận và thống kê lượt chấm"
+ },
+ "sig": "zMaGvC4BQQfiCaHw+M+ng67Q6ktcQY8/5Tpmz4GA+rpOIxZGlaQb9Os7fg2gNjysweyYkPesdklEy/jBZcukDQ=="
+}
