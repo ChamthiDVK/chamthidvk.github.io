@@ -1,10 +1,10 @@
 {
  "payload": {
-  "version": "1.2.3",
-  "url": "https://github.com/ChamthiDVK/chamthidvk.github.io/releases/download/v1.2.3/DVK-TestPro_Setup_v1.2.3.exe",
-  "sha256": "e2cd9db6153d7ad68f6907e05963e700a6319ae0bed2cd0f2ee99fff9df4f5a4",
-  "size": 65960920,
-  "notes": "Cập nhật thỏa thuận và thống kê lượt chấm"
+  "version": "1.2.4",
+  "url": "https://github.com/ChamthiDVK/chamthidvk.github.io/releases/download/v1.2.4/DVK-TestPro_Setup_v1.2.4.exe",
+  "sha256": "4299a3d3c4266591439027f637b7a1db99f97b2dd08c719e7ccb525bd2c44e05",
+  "size": 65993996,
+  "notes": "Mới trong v1.2.4: Ảnh phiếu mặc định vừa chiều ngang và có thanh cuộn ngang. Thêm thẻ Tệp ảnh để bấm tên tệp và xem phiếu. Nhận dạng lại toàn bộ bằng nút Nhận dạng, hoặc bấm chuột phải để nhận dạng, xóa hay xoay phải 90° các bài đã chọn. Độ nhạy nhập bằng số, cách nhận dạng giữ như v1.2.3. Có thể chọn thí sinh trong danh sách SBD và bấm Delete để xóa. Tăng cỡ chữ, căn lại đường kẻ cột và làm rõ trạng thái nút. Hiện đầy đủ cảnh báo ngay trong bảng, nhấp đúp để xem chi tiết, cảnh báo vắng thi ghi kèm tên môn."
  },
- "sig": "zMaGvC4BQQfiCaHw+M+ng67Q6ktcQY8/5Tpmz4GA+rpOIxZGlaQb9Os7fg2gNjysweyYkPesdklEy/jBZcukDQ=="
+ "sig": "xcfKb2+v9YZfkPI8LX6PtJw5jse3VPCEZt1eJROS5dbxP7WhTyugcM/PeylIVsDaWeLoec+zXmeHIrC8VSzoCw=="
 }
