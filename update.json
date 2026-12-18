@@ -1,10 +1,10 @@
 {
  "payload": {
-  "version": "1.2.4",
-  "url": "https://github.com/ChamthiDVK/chamthidvk.github.io/releases/download/v1.2.4/DVK-TestPro_Setup_v1.2.4.exe",
-  "sha256": "4299a3d3c4266591439027f637b7a1db99f97b2dd08c719e7ccb525bd2c44e05",
-  "size": 65993996,
-  "notes": "Mới trong v1.2.4: Ảnh phiếu mặc định vừa chiều ngang và có thanh cuộn ngang. Thêm thẻ Tệp ảnh để bấm tên tệp và xem phiếu. Nhận dạng lại toàn bộ bằng nút Nhận dạng, hoặc bấm chuột phải để nhận dạng, xóa hay xoay phải 90° các bài đã chọn. Độ nhạy nhập bằng số, cách nhận dạng giữ như v1.2.3. Có thể chọn thí sinh trong danh sách SBD và bấm Delete để xóa. Tăng cỡ chữ, căn lại đường kẻ cột và làm rõ trạng thái nút. Hiện đầy đủ cảnh báo ngay trong bảng, nhấp đúp để xem chi tiết, cảnh báo vắng thi ghi kèm tên môn."
+  "version": "1.2.5",
+  "url": "https://github.com/ChamthiDVK/chamthidvk.github.io/releases/download/v1.2.5/DVK-TestPro_Setup_v1.2.5.exe",
+  "sha256": "9b496b16689f4bc2513ecf49b564c4ad47068dcf4e627bb40f75748be97065ed",
+  "size": 67343975,
+  "notes": "DVK-TestPro v1.2.5: Tự chỉnh chiều phiếu scan ngang, dọc hoặc lộn ngược. Bổ sung đủ bốn mẫu phiếu in sẵn, căn lại mẫu 3MD-6SBD và 4MD-8SBD. Khoanh đỏ các ô tô trùng, báo riêng nét tô mờ và hiển thị đường dẫn ảnh gốc trong chi tiết cảnh báo. Làm rõ đường kẻ cột, thêm thanh cuộn dọc cho danh sách thí sinh, đưa nút Nhập và Xóa lên cùng hàng với tiêu đề và tăng cỡ chữ menu chuột phải. Tối ưu bước đọc mã máy khi khởi động."
  },
- "sig": "xcfKb2+v9YZfkPI8LX6PtJw5jse3VPCEZt1eJROS5dbxP7WhTyugcM/PeylIVsDaWeLoec+zXmeHIrC8VSzoCw=="
+ "sig": "n8Jx8BSmiCOUYHHrh4f+BFH/GdlfRpptELQb0xUGexIZz9AIaU+OyMFJA2Ghk6F5FbqXZMZpRzIaw4NnO+KOAA=="
 }
