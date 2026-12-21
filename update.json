@@ -1,10 +1,10 @@
 {
  "payload": {
-  "version": "1.2.5",
-  "url": "https://github.com/ChamthiDVK/chamthidvk.github.io/releases/download/v1.2.5/DVK-TestPro_Setup_v1.2.5.exe",
-  "sha256": "64bc20a77e8a325f88d40efa05fcd00e562b9220faaed4f750fa315525fbe876",
-  "size": 67942581,
-  "notes": "DVK-TestPro v1.2.5 - Cập nhật từ v1.2.4DÒNG DÁN VÀO \"GHI CHÚ CẬP NHẬT\"Tự chọn chiều phiếu scan ngang, dọc hoặc lộn ngược. Khoanh đỏ ô tô trùng và báo riêng nét tô mờ. Có năm mẫu chuẩn với ảnh xem trước và PDF để in, gồm mẫu Bộ GD 2025 - CV1239. Hồ sơ .dvk mang theo JSON và PDF phiếu trống. Có nút Xuất mẫu ZIP và nhập lại gói mẫu. Cải thiện bảng thí sinh, cảnh báo, menu chuột phải và cửa sổ sửa mẫu. Tối ưu bước đọc mã máy và hiển thị tiến độ cho các lần cập nhật từ v1.2.5 trở đi.NỘI DUNG ĐĂNG GITHUB RELEASE v1.2.5• Nhận dạng phiếu scan ngang, dọc hoặc đảo ngược theo mẫu đã chọn. Phiếu chưa xác định được chiều sẽ được đưa vào diện kiểm tra. Ảnh scan gốc được giữ nguyên.• Khoanh đỏ các ô tô trùng ở hàng chọn đáp án hoặc cùng cột SBD, mã đề, Phần III. Báo riêng nét tô mờ và ghi chi tiết vị trí cần rà.• Tích hợp năm mẫu chuẩn DVK-TestPro-6SBD3MD, DVK-TestPro-8SBD4MD, DVK-TestPro-4066, DVK-TestPro-3066N và Bộ GD 2025 - CV1239. Mẫu chuẩn tự nạp ảnh nền khi sửa, hỗ trợ xem trước và mở PDF để in. Dùng chung trình chỉnh hai bước, lưu bản sao theo tên mới và bảo vệ mẫu chuẩn khỏi ghi đè hoặc xóa.• Thêm Xuất mẫu ZIP và nhập lại gói mẫu. Hồ sơ .dvk lưu cấu hình JSON và PDF phiếu trống nếu có, giúp chuyển mẫu sang máy khác. Ảnh bài làm vẫn nằm trong thư mục scan.• Làm rõ đường kẻ cột và thanh cuộn danh sách thí sinh. Đưa nút Nhập/Xóa lên cùng hàng tiêu đề và tăng cỡ chữ menu chuột phải, bảng khối câu hỏi.• Cửa sổ Chi tiết cảnh báo có chữ lớn hơn và đường dẫn ảnh gốc có thể sao chép. Khi quay về ứng dụng, cửa sổ tạo hoặc sửa mẫu đang mở được đưa ra trước.• Tối ưu bước truy vấn mã máy lúc mở phần mềm. Sau khi đã cài v1.2.5, lần cập nhật tiếp theo hiển thị tiến độ tải, kiểm tra tệp và chuyển sang bộ cài.• Trang giới thiệu tập trung vào Windows, có năm PDF mẫu, Excel mẫu và hai gói Cá nhân 5.000 bài/năm, Nhà trường 50.000 bài/năm.Lưu ý: lần nâng cấp từ v1.2.4 dùng giao diện cập nhật của v1.2.4."
+  "version": "1.2.6",
+  "url": "https://github.com/ChamthiDVK/chamthidvk.github.io/releases/download/v1.2.6/DVK-TestPro_Setup_v1.2.6.exe",
+  "sha256": "70cdc520e8d95dd0758d347a18f2e97b9c94a74534fc6546d1ab17af04ce9353",
+  "size": 67463570,
+  "notes": ""
  },
- "sig": "ND/WrV8y4NGf4xC4xQ4kFbLZ7Vz4XmyEw67coGDGMASF/HPBmIubd0abNqssrdGfcF4qrQuG/4XjZIYbDfgXDg=="
+ "sig": "18Wzs8HPfyn3ATor9vFF8Vo5kCr07QYdZT8990gefBoqlYzGzw8NG2sHP0A4xXtzjyGMwJA1iRZx+VmF4UYUBg=="
 }
