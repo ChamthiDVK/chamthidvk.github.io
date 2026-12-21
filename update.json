@@ -2,9 +2,9 @@
  "payload": {
   "version": "1.2.6",
   "url": "https://github.com/ChamthiDVK/chamthidvk.github.io/releases/download/v1.2.6/DVK-TestPro_Setup_v1.2.6.exe",
-  "sha256": "70cdc520e8d95dd0758d347a18f2e97b9c94a74534fc6546d1ab17af04ce9353",
-  "size": 67463570,
+  "sha256": "f0d447993d44030bc4704317275c1b92c89ca1251263fbd9e6078894d06b11fd",
+  "size": 67465680,
   "notes": ""
  },
- "sig": "18Wzs8HPfyn3ATor9vFF8Vo5kCr07QYdZT8990gefBoqlYzGzw8NG2sHP0A4xXtzjyGMwJA1iRZx+VmF4UYUBg=="
+ "sig": "bh7b2nsZQA/lLfM8ZNFZEjGDbACrulPXRQirETZNgcq0IXkxBkyslgzpH2yvmKwSTW+BoKhcpjrZe5DFiWUICA=="
 }
