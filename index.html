@@ -15,6 +15,8 @@
     <a class="brand" href="#dau-trang"><img src="dvk-testpro-logo.webp" width="42" height="42" alt="">DVK-TestPro</a>
     <nav aria-label="Điều hướng">
       <a href="#diem-noi-bat">Điểm nổi bật</a>
+      <a href="#thong-ke">Thống kê</a>
+      <a href="#cham-tap-trung">Chấm cả trường</a>
       <a href="#cach-cham">Cách chấm</a>
       <a href="#mau-phieu">Tài liệu mẫu</a>
       <a href="#goi-su-dung">Gói sử dụng</a>
@@ -35,8 +37,8 @@
         </div>
       </div>
       <figure class="scan">
-        <img src="assets/nhan-dang-phieu.webp" width="315" height="393" alt="Một phần ảnh phiếu scan với vòng xanh bám theo các ô tròn đã đọc">
-        <figcaption><span class="ring" aria-hidden="true"></span> Vòng xanh chỉ ô phần mềm đã đọc.</figcaption>
+        <img src="assets/nhan-dang-phieu.webp" width="347" height="416" alt="Một phần ảnh phiếu scan với vòng xanh bám theo các ô tròn đã đọc">
+        <figcaption><span class="ring" aria-hidden="true"></span> Minh họa vòng nhận dạng trên mẫu DVK.</figcaption>
       </figure>
     </div>
   </section>
@@ -50,11 +52,11 @@
       </article>
       <article class="feature prominent">
         <h3>Chấm hàng nghìn bài trong một lượt</h3>
-        <p>Tác giả đã thử xử lý <strong>4.237 bài trong khoảng 16 phút</strong>. Một lượt thử khác xử lý <strong>884 bài trong 129 giây</strong>. Thời gian phụ thuộc máy và chất lượng bản scan. Hạn mức năm áp dụng theo gói sử dụng.</p>
+        <p>Tác giả đã thử xử lý <strong>4.237 bài trong khoảng 16 phút</strong>. Một lượt thử khác xử lý <strong>884 bài trong 129 giây</strong>. Thời gian phụ thuộc máy và chất lượng bản scan. Gói Cá nhân có giới hạn riêng theo lượt và theo năm.</p>
       </article>
       <article class="feature">
         <h3>Một tệp Excel cho cả kỳ thi</h3>
-        <p>Nhập danh sách thí sinh và đáp án các môn từ một tệp Excel mẫu. Chọn các nhóm đáp án của tổ hợp môn hoặc cả ba khối trong cùng lượt chấm.</p>
+        <p>Có thể đặt danh sách thí sinh và đáp án các môn trong cùng một tệp Excel hoặc dùng các tệp riêng. Nhập SBD và đáp án bằng hai nút tương ứng, rồi chọn nhóm môn hoặc khối cần chấm.</p>
       </article>
       <article class="feature">
         <h3>Căn phiếu và chỉnh nhận dạng</h3>
@@ -74,13 +76,60 @@
       </article>
       <article class="feature">
         <h3>Quản lý hồ sơ theo môn thi</h3>
-        <p>Gom hồ sơ <code>.dvk</code>, thư mục ảnh scan và tệp kết quả cùng một chỗ. Hồ sơ mang theo cấu hình mẫu và PDF phiếu trống nếu có.</p>
+        <p>Gom hồ sơ <code>.dvk</code>, thư mục ảnh scan và tệp kết quả cùng một chỗ. Từ v1.2.6, nhấp đúp tệp <code>.dvk</code> trong Windows để mở hồ sơ. Hồ sơ mang theo cấu hình mẫu và PDF phiếu trống nếu có.</p>
       </article>
     </div>
   </section>
 
-  <section class="band" id="cach-cham">
+  <section class="wrap section" id="cham-tap-trung">
+    <h2>Chấm tập trung cả trường, trả kết quả theo môn và lớp</h2>
+    <p class="school-intro">Phiếu thi xếp theo phòng, một ca có nhiều môn, nhưng giáo viên cần nhận kết quả theo từng lớp. Khi mỗi giáo viên tự chấm, nhà trường phải chờ và gom bảng điểm để làm thống kê. Nếu tổ chức chấm chung bằng phương pháp thủ công, còn có thể phát sinh khâu làm phách, ráp phách và nhập điểm.</p>
+    <div class="features school-workflow">
+      <article class="feature">
+        <h3>Nạp phiếu scan theo ca thi</h3>
+        <p>Tổ chấm có thể đưa phiếu vào theo phòng thi. DVK-TestPro dùng số báo danh, mã đề và danh sách đã nhập để phân loại kết quả, giúp giảm việc chia lại phiếu theo môn và lớp.</p>
+      </article>
+      <article class="feature">
+        <h3>Chấm nhiều môn, nhiều khối cùng lượt</h3>
+        <p>Chọn nhóm đáp án theo môn, tổ hợp hoặc khối. Nếu dùng cùng một mẫu phiếu, chỉ cần nhập mẫu một lần cho cả đợt thi.</p>
+      </article>
+      <article class="feature">
+        <h3>Rà cảnh báo trên ảnh phiếu</h3>
+        <p>Vòng màu chỉ ô đã đọc. Tổ chấm có thể đối chiếu câu bỏ trống, ô tô trùng và cột thiếu số báo danh hoặc mã đề ngay trên ảnh.</p>
+      </article>
+      <article class="feature">
+        <h3>Bàn giao kết quả cho từng lớp</h3>
+        <p>Xuất kết quả Excel, PDF hoặc ảnh bài đã chấm. Có thể tổ chức kết quả theo môn và lưu ảnh riêng theo lớp để bàn giao cho giáo viên.</p>
+      </article>
+      <article class="feature">
+        <h3>Xem thống kê theo môn và lớp</h3>
+        <p>Xem phổ điểm, bảng tần số, tỷ lệ theo nhóm điểm và các chỉ số tổng hợp ngay trong tab <a href="#thong-ke">Thống kê</a>.</p>
+      </article>
+      <article class="feature">
+        <h3>Phân công tổ chấm trên tối đa 5 máy</h3>
+        <p>Gói Nhà trường hỗ trợ tối đa 5 máy. Trong một lượt thử, DVK-TestPro xử lý <strong>4.237 bài trong khoảng 16 phút</strong>. Thời gian phụ thuộc cấu hình máy và chất lượng bản scan.</p>
+      </article>
+    </div>
+    <div class="school-promo">
+      <p><strong>Nhà trường dùng thử miễn phí đến hết ngày 01/12/2027.</strong> Đăng ký, chờ duyệt và sử dụng đầy đủ tính năng xuất kết quả, thống kê.</p>
+      <a class="button" href="#tai-ve">Tải bản Windows</a>
+    </div>
+  </section>
+
+  <section class="band" id="thong-ke">
     <div class="wrap section">
+      <h2>Phổ điểm và thống kê bài thi</h2>
+      <p>Trong v1.2.6, mở tab <strong>Thống kê</strong> để lọc theo môn và lớp. Điểm trung bình, trung vị, cao nhất, thấp nhất, biểu đồ và bảng tần số được hiển thị cùng một chỗ. Điểm 10 có cột riêng.</p>
+      <p>Xuất thống kê theo bộ lọc đang chọn dưới dạng <strong>Excel hoặc PDF</strong>, hoặc lưu riêng biểu đồ <strong>PNG</strong>.</p>
+      <figure class="stats-preview">
+        <img src="assets/thong-ke-bai-thi.png" width="1400" height="825" loading="lazy" alt="Tab Thống kê cho thấy bộ lọc, phổ điểm và bảng tần số trong cùng cửa sổ Windows">
+        <figcaption>Giao diện v1.2.6 với dữ liệu mô phỏng.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="wrap section" id="cach-cham">
+    <div>
       <h2>Từ phiếu scan đến bảng điểm</h2>
       <ol class="steps">
         <li><b>Chọn mẫu phiếu</b><span>Chọn đúng mẫu đã dùng trong lượt thi.</span></li>
@@ -96,34 +145,34 @@
     <h2>Tài liệu mẫu</h2>
     <p>In một trong năm mẫu có sẵn hoặc tạo mẫu riêng cho phiếu của trường.</p>
     <ul class="resources">
-      <li><a href="assets/DVK-TestPro-6SBD3MD.pdf">DVK-TestPro-6SBD3MD <span>PDF ↓</span></a></li>
+      <li><a href="assets/BGD-CV1239-mau.pdf">BGD-CV1239-mau <span>PDF ↓</span></a></li>
+      <li><a href="assets/BGD-CV1239-trang-den.pdf">BGD-CV1239-trang-den <span>PDF ↓</span></a></li>
       <li><a href="assets/DVK-TestPro-8SBD4MD.pdf">DVK-TestPro-8SBD4MD <span>PDF ↓</span></a></li>
-      <li><a href="assets/DVK-TestPro-4066.pdf">DVK-TestPro-4066 <span>PDF ↓</span></a></li>
-      <li><a href="assets/DVK-TestPro-3066N.pdf">DVK-TestPro-3066N <span>PDF ↓</span></a></li>
-      <li><a href="assets/Bộ GD 2025 - CV1239.pdf">Bộ GD 2025 - CV1239 <span>PDF ↓</span></a></li>
+      <li><a href="assets/DVK-TestPro-6SBD3MD.pdf">DVK-TestPro-6SBD3MD <span>PDF ↓</span></a></li>
+      <li><a href="assets/DVK-TestPro-Ngang.pdf">DVK-TestPro-Ngang <span>PDF ↓</span></a></li>
       <li><a href="DVK-TestPC_Mau_SBD_Dap_An.xlsx" download>Danh sách thí sinh và đáp án <span>Excel ↓</span></a></li>
-      <li><a href="https://github.com/ChamthiDVK/chamthidvk.github.io/releases/download/du-lieu-mau/DVK-TestPro_BoDuLieuMau.zip">Bộ dữ liệu thực hành <span>ZIP ↓</span></a></li>
     </ul>
+    <p><a href="assets/GIAY_PHEP_FONT_DEJAVU.txt">Giấy phép font trong PDF mẫu (DejaVu)</a></p>
   </section>
 
   <section class="band" id="goi-su-dung">
     <div class="wrap section">
       <h2>Gói sử dụng</h2>
+      <p>Chương trình dùng thử miễn phí <strong>đến hết ngày 01/12/2027</strong>.</p>
       <div class="plans">
         <article class="plan">
           <h3>Cá nhân</h3>
-          <p class="quota">5.000 <small>bài/năm</small></p>
-          <ul><li>Dùng trên 1 máy.</li><li>Đăng ký miễn phí.</li></ul>
+          <p class="quota">1.000 <small>bài/năm</small></p>
+          <ul><li>Đăng ký được duyệt tự động. Dùng trên 1 máy.</li><li>Tối đa 50 bài mỗi lượt nhận dạng.</li><li>Xem điểm, rà cảnh báo và xuất Excel cơ bản.</li></ul>
         </article>
         <article class="plan school">
           <h3>Nhà trường</h3>
-          <p class="quota">50.000 <small>bài/năm</small></p>
-          <ul><li>Hạn mức dùng chung trên tối đa 5 máy đã được duyệt.</li><li>Nhà trường cử người phụ trách đăng ký và chờ duyệt.</li></ul>
+          <p class="quota">5 <small>máy tối đa</small></p>
+          <ul><li>Nhà trường cử người phụ trách đăng ký và chờ duyệt.</li><li>Không giới hạn số bài theo năm.</li><li>Đầy đủ tính năng xuất kết quả và thống kê bài thi.</li></ul>
         </article>
       </div>
-      <p>Cả hai gói đều có chức năng xuất Excel, PDF và ảnh bài đã chấm.</p>
       <h3>Quyền riêng tư</h3>
-      <p>Ảnh bài thi, danh sách thí sinh, đáp án và điểm được xử lý trên máy Windows. Khi nhận dạng bằng gói Nhà trường, phần mềm cần Internet để kiểm tra hạn mức dùng chung.</p>
+      <p>Ảnh bài thi, danh sách thí sinh, đáp án và điểm được xử lý trên máy Windows. Khi đăng ký, duyệt hoặc đồng bộ quyền sử dụng, phần mềm cần kết nối Internet.</p>
     </div>
   </section>
 
@@ -136,6 +185,7 @@
       </div>
       <a class="button" data-download href="https://github.com/ChamthiDVK/chamthidvk.github.io/releases/latest">Tải bản Windows</a>
     </div>
+    <p class="update-guide">Từ v1.2.6, DVK-TestPro hiển thị tiến độ tải, hỏi trước khi cài và dùng cửa sổ bộ cài để báo tiến độ. Khi cài xong, người dùng chọn có mở lại phần mềm hay không.</p>
   </section>
 </main>
 <footer id="lien-he">
