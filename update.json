@@ -1,10 +1,10 @@
 {
  "payload": {
-  "version": "1.2.6",
-  "url": "https://github.com/ChamthiDVK/chamthidvk.github.io/releases/download/v1.2.6/DVK-TestPro_Setup_v1.2.6.exe",
-  "sha256": "ef5cf416c42d1716a6e32936e7cd2698ba6cbf4d1a15cb50a1e32dc43b604363",
-  "size": 67455250,
+  "version": "1.2.7",
+  "url": "https://github.com/ChamthiDVK/chamthidvk.github.io/releases/download/v1.2.7/DVK-TestPro_Setup_v1.2.7.exe",
+  "sha256": "2912e069e66f350f061d2064c178185f7836bd4fb23f566ef1fdf87d0882143c",
+  "size": 67474261,
   "notes": ""
  },
- "sig": "uFdggnCmSl973QmvpzMzJKGY3L8Nbj1SDUs03jFB97nJ7ga9l2AE0W81e8qhhUgG2paGV0XUNNUZLidb3MQYCA=="
+ "sig": "G7SQevFsoDgEUCg2d6+Go45i1vayr4vy5On6M8EoPrO2pHvXdsi8dsbOyRCHzC1R1gjCN64vW1aYZ+dXwLYJDA=="
 }
