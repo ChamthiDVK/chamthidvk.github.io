@@ -1,10 +1,10 @@
 {
  "payload": {
-  "version": "1.2.8",
-  "url": "https://github.com/ChamthiDVK/chamthidvk.github.io/releases/download/v1.2.8/DVK-TestPro_Setup_v1.2.8.exe",
-  "sha256": "34ec1f8d4d7695bb9cfdb90ba7a270747c8dff4ce77cdfe677467de95aca46f9",
-  "size": 67473877,
-  "notes": ""
+  "version": "1.2.9",
+  "url": "https://github.com/ChamthiDVK/chamthidvk.github.io/releases/download/v1.2.9/DVK-TestPro_Setup_v1.2.9.exe",
+  "sha256": "39e999cc4853e75dd9b883102c4d5dd5b5ce12dd884e8681cf08939f179852db",
+  "size": 67487286,
+  "notes": "Các cải tiến đã có trong v1.2.8 và tiếp tục có trong v1.2.9"
  },
- "sig": "d7jN7mhrDCn/A7K86qBAQqFj57ahV2qdvVthOS1mEcYmeZ2+FETEYbLzMf/1fFThEnhTa6xWqbRjOZtGSDBpDQ=="
+ "sig": "BBkBRjB7Kp2g94Lr/nfaHyLSWKxOxZQ40RgNHs3/nrK61iSb6gjAfbM9vmo7BrpqGQX3T9HhuVcnKUyTICReDw=="
 }
