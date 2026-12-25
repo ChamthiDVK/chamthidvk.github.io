@@ -19,3 +19,6 @@
 .school-workflow{margin-top:1.2rem}
 .school-promo{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center;margin-top:1.2rem;padding:1.15rem 1.4rem;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
 .school-promo p{flex:1 1 28rem;margin:0}
+
+/* Ảnh minh họa tập trung vào biểu đồ, bỏ thanh điều hướng của lần chụp cũ. */
+.stats-example { clip-path: inset(5.4% 0 0); }
